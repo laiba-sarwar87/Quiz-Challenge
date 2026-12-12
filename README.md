@@ -21,7 +21,7 @@ A simple and interactive Quiz App with a beautiful UI.
 
 ### 🚀 How to Run Locally
 1. Clone the repo:
-   `git clone https://github.com/sarwar87/Quiz-Challenge.git`
+   `git clone https://github.com/laiba-sarwar87/Quiz-Challenge.git`
 2. Open `index.html` in your browser
 3. Click on "Start Quiz" and enjoy!
 
