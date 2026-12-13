@@ -9,7 +9,7 @@ A simple and interactive Quiz App with a beautiful UI.
 
 ### ✨ Features
 - 5 Interactive MCQs
-- Instant Result & Score
+- Instant Result & score
 - Clean and Responsive Design
 - Neon Glow UI
 - Works on Mobile and Desktop
