@@ -53,10 +53,8 @@ Quiz-Challenge/
 
 Clone the repository:
 
-```bash
-git clone 
+git clone https://github.com/laiba-sarwar87/Quiz-Challenge.git
 cd Quiz-Challenge
-```
 
 Then open `index.html` in a web browser. No package installation, server, or build step is required.
 
