@@ -8,7 +8,7 @@ The questions cover geography, science, literature, and computing.
 ## Live Demo
 
 [Open Quiz Challenge](https://laiba-sarwar87.github.io/Quiz-Challenge/)
-
+![Quiz Challenge Screenshot](screenshot.png)
 ## Features
 
 - **Five multiple-choice questions** with four answer options each
@@ -39,6 +39,20 @@ The questions cover geography, science, literature, and computing.
 | CSS3 | Dark neon styling and fluid layout |
 | JavaScript | Questions, answer checking, score tracking, and navigation |
 
+## What I Learned
+
+- DOM manipulation to dynamically display questions and options
+- Event handling for user selections and navigation
+- State management for tracking score and current question
+- Building a responsive layout with CSS Flexbox
+
+## Future Improvements
+
+- Add a timer for each question
+- Add category-wise questions (Science, Geography, History)
+- Save high score using localStorage
+- Add difficulty levels: Easy, Medium, Hard
+
 ## Project Structure
 
 ```text
@@ -57,6 +71,10 @@ git clone https://github.com/laiba-sarwar87/Quiz-Challenge.git
 cd Quiz-Challenge
 
 Then open `index.html` in a web browser. No package installation, server, or build step is required.
+
+## License
+
+This project is open source and available for learning purposes.
 
 ## Author
 
